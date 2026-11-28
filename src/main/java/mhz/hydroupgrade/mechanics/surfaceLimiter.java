@@ -56,7 +56,7 @@ public final class surfaceLimiter {
         while (level.getBlockState(new BlockPos(x, (int) y, z)).liquid()) {
             y += 0.05;
         }
-        return y + level.getBlockState(new BlockPos(x, (int) (y - 0.05), z)).getFluidState().getHeight() - 1.0;
+        return y + level.getBlockState(new BlockPos(x, (int) (y - 0.05), z)).getFluidState().getOwnHeight() - 1.0;
     }
 
     public static boolean check_nerbyCancel(Player player) {
